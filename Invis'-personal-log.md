@@ -1,0 +1,1 @@
+Welcome to Invis' personal log!
