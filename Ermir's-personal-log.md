@@ -1,0 +1,1 @@
+Welcome to Ermir's personal log!
