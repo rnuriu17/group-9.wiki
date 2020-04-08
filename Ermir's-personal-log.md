@@ -10,4 +10,4 @@ On the second week decided that for our project we are going to work on creating
 * Invis Topalli - Tester 
 * Ronaldo Dumani - Client Representative
 * and i was assigned the role of the researcher. 
-We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
+* We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
