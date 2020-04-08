@@ -6,3 +6,11 @@ Welcome to Ronald's personal log!
 *     Decided about the idea of our project
 *     Held our first meeting
 
+# Week 2 (02.04.2020-09.04.2020)
+
+  *   As a group we discussed about the problem and all of us through proposing ideas and solutions with each other we predefined the main way software will work.
+
+*     Thought about making client Q and A, information that will be need in the database so it can be more efficent.
+
+
+
