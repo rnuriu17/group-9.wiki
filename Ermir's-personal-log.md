@@ -6,7 +6,8 @@ On the first week we were given the project from the professor Igli Hakrama. On 
 # Week 2(02.04.2020-09.04.2020)
 On the second week decided that for our project we are going to work on creating a Distribution System.In this week we also decided our members roles on the project, which consists of:
 1. Rei Nuriu - Team Leader and Editor
-2. Ermir Hidri - Researcher
-3. Mateo Bako - Repo Master
-4. Invis Topalli - Tester 
-5. Ronaldo Dumani - Client Representative
+2. Mateo Bako - Repo Master
+3. Invis Topalli - Tester 
+4. Ronaldo Dumani - Client Representative
+5. and i was assiggined the role of the researcher
+We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
