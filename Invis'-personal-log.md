@@ -1,1 +1,15 @@
 Welcome to Invis' personal log!
+# Week 1 (26.03.2020 - 02.04.2020)
+* I created my Github account after our groups were assigned.
+* Each meeting was held every Monday and Wednesday at 18:00 by using Zoom.
+* We presented different ideas and mine was for the Epoka canteen system.
+
+# Week 2 (02.04.2020 - 09.04.2020)
+* On Monday, after discussing each idea we had , we decided that Rei's idea was the best( Distribution System).
+* We assigned each group member a job and also we named our project.
+* I was assigned as the tester of the team.
+* On Wednesday we decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite 
+  database to process and hold data.
+
+
+
