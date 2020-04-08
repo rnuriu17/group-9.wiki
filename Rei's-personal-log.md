@@ -5,4 +5,4 @@ Welcome to Rei's personal log!
 * We decided to use a whatsapp group in order to communicate every time of the day and also to have group meetings every monday and wednesday at 18.00 by using Zoom app.
 * I was elected as team leader and we also assigned jobs for each member.
 * I was also assigned as the editor of the group.
-* We shared a lot of ideas but decided to go with the idea of a Distribution system which we will help my father's company.
+* We shared a lot of ideas but decided to go with the idea of managing a Distribution system which will help my father's company.
