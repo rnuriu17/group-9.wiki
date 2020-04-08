@@ -3,6 +3,11 @@ Welcome to Rei's personal log!
 * After professor told us about the project and after deciding the groups and the members for each group, we immediately exchanged the contacts between members(numbers and emails).
 * I created my personal github account.
 * We decided to use a whatsapp group in order to communicate every time of the day and also to have group meetings every monday and wednesday at 18.00 by using Zoom app.
+* We shared a lot of ideas and my idea was about creating a Distribution system which will help my father's company.
+
+# Week 2 (02.04.2020-09.04.2020)
+* We took in consideration each of the ideas presented by the members and we decided to go with my idea of creating a Distribution System to help my father's company for better organization.
 * I was elected as team leader and we also assigned jobs for each member.
 * I was also assigned as the editor of the group.
-* We shared a lot of ideas but decided to go with the idea of creating a Distribution system which will help my father's company.
+* As the editor and team leader I have to deal with meeting reports and also correct and check each of the members personal log.
+* We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
