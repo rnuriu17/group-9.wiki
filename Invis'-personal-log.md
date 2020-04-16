@@ -8,8 +8,11 @@ Welcome to Invis' personal log!
 * On Monday, after discussing each idea we had , we decided that Rei's idea was the best( Distribution System).
 * We assigned each group member a job and also we named our project.
 * I was assigned as the tester of the team.
-* On Wednesday we decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite 
-  database to process and hold data.
+* On Wednesday we decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite * database to process and hold data.
 
+# Week 3 (09.04.2020 - 16.04.2020)
+* My main task was to observe how well the sketches gathered work in the market.
+* I also gave ideas regarding the sketches after watching different videos in youtube about the design process.
+* Helped the group with the Requirements Specifications.
 
 
