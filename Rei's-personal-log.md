@@ -10,4 +10,11 @@ Welcome to Rei's personal log!
 * I was elected as team leader and we also assigned jobs for each member.
 * I was also assigned as the editor of the group.
 * As the editor and team leader I have to deal with meeting reports and also correct and check each of the members personal log.
-* We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
+* We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also MySQL database to process and hold data.
+
+# Week 3 (09.04.2020-16.04.2020)
+* Our duty for this week was to draw the first basic sketches and also start completing the requirement specification document. 
+* From the meeting of this week I was assigned with the duty of drawing and designing the sketches. 
+* The sketches was also observed by Invis and Ermir which were going to help me with ideas and examples from the best online systems. 
+* I also helped my group members for completing the requirement specification model. 
+* At the end as an editor, I checked everybody's work and organized them as required by the professor.
