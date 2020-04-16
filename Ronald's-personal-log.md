@@ -12,5 +12,13 @@ Welcome to Ronald's personal log!
 
 *   Thought about making client Q and A, information that will be need in the database so it can be more efficent.
 
+# Week 3 (09.04.2020-16.04.2020)
+
+   *  Discussed about the product description
+   *  Discussed all the user scenarios
+   *  Recheck the requirements specification
+   *  Determined some of the functional requirement
+
+
 
 
