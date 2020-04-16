@@ -19,4 +19,15 @@
 We have to write the dates and the weeks followed by a simple explanation of what we did on that week.
 Logs are used by the editor and team leader to follow tracks of each member so that it is easier for him to organize and advice every member.
 
+# Week 3
+* This week we discussed about our program sketch design. Members brought different ideas after observing different distribution systems.
+* After observing different structures, all members participated and helped build the main sketch about our Distribution System.
+* We decided to start reading about the Requirement Specifications and divided tasks that each member has to work on completing the Requirement Specifications until the dependencies.
+
+## Tasks assigned:  
+* Rei Nuriu - Editor: mainly worked on the structure of the sketch that we are going to use for our Distribution System;   
+* Ronald Dumani- Client Representative: helped design sketches and worked mainly in the requirements specifications;   
+* Invis Topalli- Tester: observed how well the sketches gathered worked in the market; 
+* Ermir Hidri- Researcher: researched possible designs for our sketch;   
+* Mateo Bako- Repo master: helped and worked with data gathering on requirements specifications.  
 
