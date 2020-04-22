@@ -17,3 +17,6 @@ On the second week decided that for our project we are going to work on creating
 On the third week except working on my task regarding the Requirements Specifications, my main job was to look for sketches about our Distribution System. 
 After watching the videos suggested by professor and observing different sketches of distribution systems available on the market, I presented the sketch ideas to the other members of the group.
 And after consulting with each other we decided the sketch we were going to design for our Distribution System. 
+
+# Week 4 (16.04.2020-23.04.2020)
+On the fourth week we worked on Documentation. My task was to work on usability requirement and efficiency requirements.
