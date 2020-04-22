@@ -19,6 +19,11 @@ Welcome to Ronald's personal log!
    *  Recheck the requirements specification
    *  Determined some of the functional requirement
 
+# Week 4 (16.04.2020-23.04.2020)
 
-
+* Assign member's of the group pages to implement in Html and CSS.
+* Sketch of database(Ronald Dumani,Rei Nuriu)
+* Use cases(Ronald Dumani)
+* Recheck the requirements specification
+* Determined some of the functional requirement
 
