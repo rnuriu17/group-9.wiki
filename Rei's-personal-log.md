@@ -18,3 +18,10 @@ Welcome to Rei's personal log!
 * The sketches was also observed by Invis and Ermir which were going to help me with ideas and examples from the best online systems. 
 * I also helped my group members for completing the requirement specification model. 
 * At the end as an editor, I checked everybody's work and organized them as required by the professor.
+
+# Week 4 (16.04.2020-23.04.2020)
+* This week we evaluated the job done until now and tried to consolidate our ideas even more.
+* Group is organized in two main jobs for this week.
+* My duty is to complete the functional requirements part together with Ronald.
+* Also as an editor and leader I checked everybody's job and organized them into one document.
+
