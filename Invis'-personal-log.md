@@ -15,4 +15,7 @@ Welcome to Invis' personal log!
 * I also gave ideas regarding the sketches after watching different videos in youtube about the design process.
 * Helped the group with the Requirements Specifications.
 
+# Week 4 (16.04.2020-23.04.2020)
+* My task was to complete the Nonfunctional Requirements together with Mateo and Ermir.
+* I was more focused on the Organizational Requirements.
 
