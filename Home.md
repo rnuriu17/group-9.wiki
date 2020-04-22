@@ -31,3 +31,16 @@ Logs are used by the editor and team leader to follow tracks of each member so t
 * Ermir Hidri- Researcher: researched possible designs for our sketch;   
 * Mateo Bako- Repo master: helped and worked with data gathering on requirements specifications.  
 
+# Week 4
+ * First we discussed and evaluated the job we had done until now.
+ * We discussed a lot about the sketches made last week and about the suggestions that the professor gave us last time.
+ * For this week as assigned by the professor we have to continue completing requirement specification document.
+ * By completing the requirements document we will consolidate even more the ideas for our system.
+ * Requirements are categorized into two main categories (functional and non-functional) and so the members of our group would be divided into two groups. Sure we do not forget the Domain Requirements.
+
+## Tasks assigned
+* Rei and Ronald will have to take care of the functional requirements part.
+* Invis, Mateo and Ermir will deal with non-functional requirements and domain requirements.
+* Each of the groups will deliver his job to the leader two days after the meeting so he can check the work done by every member.
+
+
