@@ -17,4 +17,5 @@ Welcome to Mateo's personal log!
 * I gave some ideas about the sketches and which choice would fit better.
 
 # Week 4 (16.04.2020-23.04.2020)
-
+On the fourth week we worked on documentation, my task was to complete availability requirements and security requirements.
+As about functional requirements i gave ideas about some requirements and comments.
