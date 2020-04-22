@@ -19,4 +19,4 @@ After watching the videos suggested by professor and observing different sketche
 And after consulting with each other we decided the sketch we were going to design for our Distribution System. 
 
 # Week 4 (16.04.2020-23.04.2020)
-On the fourth week we worked on Documentation. My task was to work on usability requirement and efficiency requirements.
+On the fourth week we worked on Documentation.I worked with Mateo and Invis on completing the Nonfunctional Requirements of our software. My task was to work on usability requirement and efficiency requirements.
