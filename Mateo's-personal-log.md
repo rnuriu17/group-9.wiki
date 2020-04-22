@@ -15,3 +15,6 @@ Welcome to Mateo's personal log!
 # Week 3 (09.04.2020-16.04.2020)
 * On the third week we met and created sketches for our project after we saw some tutorials on how to create one.
 * I gave some ideas about the sketches and which choice would fit better.
+
+# Week 4 (16.04.2020-23.04.2020)
+
