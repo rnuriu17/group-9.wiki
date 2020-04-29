@@ -27,3 +27,8 @@ Welcome to Ronald's personal log!
 * Recheck the requirements specification
 * Determined some of the functional requirement
 
+# Week 5 (23.04.2020-30.04.2020)
+* All as a group worked on user scenarios.
+* Discussed the structure of the database and sketched a part of ER diagram.
+* started a little with use cases.
+
