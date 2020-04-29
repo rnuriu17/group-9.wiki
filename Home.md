@@ -1,5 +1,18 @@
 # Welcome to the group-9 wiki!
 
+# Week 5
+## Topics Discussed:
+The main topic discussed this week were the functionalities of the projects, the right that
+each user has and also improving the first sketches of the application. 
+Also we discussed the guidelines for Use Scenarios. 
+
+## Decisions Made:
+Firstly we started working on User Scenarios.
+We improved the sketches.
+
+## Tasks Assigned:
+All team members should start working on User Scenarios.
+
 # Week 4
  * First we discussed and evaluated the job we had done until now.
  * We discussed a lot about the sketches made last week and about the suggestions that the professor gave us last time.
