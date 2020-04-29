@@ -25,3 +25,7 @@ Welcome to Rei's personal log!
 * My duty is to complete the functional requirements part together with Ronald.
 * Also as an editor and leader I checked everybody's job and organized them into one document.
 
+# Week 5 (23.04.2020-30.04.2020)
+* This week we had to deal with user scenarios.
+* All the group worked together to write the possible scenarios.
+* I checked them at the end and uploaded to github 
