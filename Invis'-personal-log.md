@@ -19,3 +19,7 @@ Welcome to Invis' personal log!
 * My task was to complete the Nonfunctional Requirements together with Mateo and Ermir.
 * I was more focused on the Organizational Requirements.
 
+# Week 5 (23.04.2020-30.04.2020)
+* All of the group members had to work with the user's scenarios task.
+* I gave some ideas for improving the sketches of our application.
+
