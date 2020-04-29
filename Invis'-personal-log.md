@@ -20,6 +20,6 @@ Welcome to Invis' personal log!
 * I was more focused on the Organizational Requirements.
 
 # Week 5 (23.04.2020-30.04.2020)
-* All of the group members had to work with the user's scenarios task.
+* All of the group members had to work with the user scenarios task.
 * I gave some ideas for improving the sketches of our application.
 
