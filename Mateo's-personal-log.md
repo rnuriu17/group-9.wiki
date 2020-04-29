@@ -19,3 +19,7 @@ Welcome to Mateo's personal log!
 # Week 4 (16.04.2020-23.04.2020)
 * On the fourth week we worked on documentation, my task was to complete external requirements.
 * As about functional requirements i gave ideas about some requirements and comments.
+
+# Week 5 (23.04.2020-30.04.2020)
+* On the fifth week i worked with my group on creating users scenario.
+* Each one of us gave some ideas in completing the task.
