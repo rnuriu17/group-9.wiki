@@ -23,3 +23,6 @@ On the fourth week we worked on Documentation.I worked with Mateo and Invis on c
 
 # Week 5 (23.04.2020-30.04.2020)
 On the fifth week all the group members were assigned with the task of working on User Scenarios. We discussed on the possible User Scenarios and helped on completing the User Scenarios.
+
+# Week 6 (30.04.2020-07.04.2020)
+On the sixth week we worked on Use Cases. My task was to also look up for some possible use case diagrams. 
