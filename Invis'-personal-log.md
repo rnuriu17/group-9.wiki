@@ -23,3 +23,8 @@ Welcome to Invis' personal log!
 * All of the group members had to work with the user scenarios task.
 * I gave some ideas for improving the sketches of our application.
 
+# Week 6 (30.04.2020-07.05.2020)
+* This week i worked on the use cases.
+* I also helped the group with the use case diagrams.
+
+
