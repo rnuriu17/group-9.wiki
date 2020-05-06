@@ -1,2 +1,2 @@
-Watched some tutorials to have a better view.
-Worked on uses cases.
+* Watched some tutorials to have a better view.
+* Worked on uses cases.
