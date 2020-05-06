@@ -23,3 +23,7 @@ Welcome to Mateo's personal log!
 # Week 5 (23.04.2020-30.04.2020)
 * On the fifth week i worked with my group on creating users scenario.
 * Each one of us gave some ideas in completing the task.
+
+# Week 6 (30.04.2020-07.05.2020)
+* On the sixth week i gave some ideas and information about use cases.
+* We also worked on the use case diagrams.
