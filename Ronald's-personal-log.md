@@ -32,3 +32,9 @@ Welcome to Ronald's personal log!
 * Discussed the structure of the database and sketched a part of ER diagram.
 * started a little with use cases.
 
+# Week 6 (01.04.2020-07.04.2020)
+*  Watched some tutorials to have a better view.
+*  Worked on uses cases.
+
+
+
