@@ -1,6 +1,6 @@
 # Welcome to the group-9 wiki!
 
-# Week 6
+# Week 6 (30.04.2022-07.05.2020)
 ## Topics Discussed:  
 The main topics discussed this week were Use Cases and Use Case Diagrams. Searching on the internet examples and deigning Use Case Diagrams. Each one of us presented different types of diagrams and we were able sketch our Use Case Diagrams.  
  
@@ -13,7 +13,7 @@ The main topics discussed this week were Use Cases and Use Case Diagrams. Search
 * Ermir was assigned the task of researching on Use Case Diagrams examples.
 *  All other members were assigned to design possible Use Case Diagrams.   
 
-# Week 5
+# Week 5 (23.04.2022-30.04.2020)
 ## Topics Discussed:
 The main topic discussed this week were the functionalities of the projects, the right that
 each user has and also improving the first sketches of the application. 
@@ -26,7 +26,7 @@ We improved the sketches.
 ## Tasks Assigned:
 All team members should start working on User Scenarios.
 
-# Week 4
+# Week 4 (16.04.2022-23.04.2020)
  * First we discussed and evaluated the job we had done until now.
  * We discussed a lot about the sketches made last week and about the suggestions that the professor gave us last time.
  * For this week as assigned by the professor we have to continue completing requirement specification document.
@@ -38,7 +38,7 @@ All team members should start working on User Scenarios.
 * Invis, Mateo and Ermir will deal with non-functional requirements and domain requirements.
 * Each of the groups will deliver his job to the leader two days after the meeting so he can check the work done by every member.
 
-# Week 3
+# Week 3 (09.04.2022-16.04.2020)
 * This week we discussed about our program sketch design. Members brought different ideas after observing different distribution systems.
 * After observing different structures, all members participated and helped build the main sketch about our Distribution System.
 * We decided to start reading about the Requirement Specifications and divided tasks that each member has to work on completing the Requirement Specifications until the dependencies.
@@ -50,7 +50,7 @@ All team members should start working on User Scenarios.
 * Ermir Hidri- Researcher: researched possible designs for our sketch;   
 * Mateo Bako- Repo master: helped and worked with data gathering on requirements specifications.  
 
-# Week 2
+# Week 2 (02.04.2022-09.04.2020)
 * We discussed for different ideas about organization of the system that we are going to create.
 * We also discussed about the technology that we are going to use for creating the system.
 * Php a will be used for the frontend while javascript, html, css & bootstrap for the frontend, and also MySQL database to process and hold data.
@@ -60,7 +60,7 @@ We have to write the dates and the weeks followed by a simple explanation of wha
 Logs are used by the editor and team leader to follow tracks of each member so that it is easier for him to organize and advice every member.
 
 
-# Week 1
+# Week 1 (26.03.2022-02.04.2020)
 •	Firstly we shared contacts (emails and phone number) and also opened and organized a github account for every member.
 •	We arranged a schedule which consists of two meetings per week. 
 •	It was better for each member of our group for the meetings to be held at 18.00 on Monday and Wednesday.
