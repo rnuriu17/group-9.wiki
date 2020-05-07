@@ -29,3 +29,8 @@ Welcome to Rei's personal log!
 * This week we had to deal with user scenarios.
 * All the group worked together to write the possible scenarios.
 * I checked them at the end and uploaded to github 
+
+# Week 6 (30.04.2020-07.05.2020)
+* We all worked as a group on use cases
+* I made the use case diagrams with draw.io together with the help of my collegues.
+* Upload the requirement specification draft.
