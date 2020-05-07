@@ -1,5 +1,18 @@
 # Welcome to the group-9 wiki!
 
+# Week 6
+## Topics Discussed:  
+The main topics discussed this week were Use Cases and Use Case Diagrams. Searching on the internet examples and deigning Use Case Diagrams. Each one of us presented different types of diagrams and we were able sketch our Use Case Diagrams.  
+ 
+## Decisions Made:  
+* Firstly we started working on Use Cases. 
+* Sketched Use Case Diagrams.   
+
+## Tasks Assigned:  
+* All team members worked on Use Cases. 
+* Ermir was assigned the task of researching on Use Case Diagrams examples.
+*  All other members were assigned to design possible Use Case Diagrams.   
+
 # Week 5
 ## Topics Discussed:
 The main topic discussed this week were the functionalities of the projects, the right that
