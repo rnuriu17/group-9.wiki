@@ -27,3 +27,9 @@ Welcome to Mateo's personal log!
 # Week 6 (30.04.2020-07.05.2020)
 * On the sixth week i gave some ideas and information about use cases.
 * We also worked on the use case diagrams.
+
+
+# Week 8 (14.05.2020-21.05.2020)
+* On the eighth week our group worked on diagrams
+* Each of us gave some options and after the best one was chosen we developed them on pc.
+
