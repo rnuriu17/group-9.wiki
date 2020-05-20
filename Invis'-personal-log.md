@@ -27,4 +27,6 @@ Welcome to Invis' personal log!
 * This week i worked on the use cases.
 * I also helped the group with the use case diagrams.
 
-
+# Week 8 (14.05.2020-21.05.2020)
+* We worked with the diagrams this week.
+*I helped the group by constructing different diagrams.
