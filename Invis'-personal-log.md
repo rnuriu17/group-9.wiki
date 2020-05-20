@@ -29,4 +29,4 @@ Welcome to Invis' personal log!
 
 # Week 8 (14.05.2020-21.05.2020)
 * We worked with the diagrams this week.
-*I helped the group by constructing different diagrams.
+* I helped the group by constructing the diagrams.
