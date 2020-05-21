@@ -1,5 +1,12 @@
 # Welcome to the group-9 wiki!
 
+
+
+# Week 7 (07.02.2020-17.05.2020)
+* We had a short meeting and discussed a little about what we have to improve for the job done so far and what we have to do for the following weeks.
+* Everybody should have a look on diagrams designation.
+* We have to make also researches about diagrams.
+
 # Week 6 (30.04.2022-07.05.2020)
 ## Topics Discussed:  
 The main topics discussed this week were Use Cases and Use Case Diagrams. Searching on the internet examples and deigning Use Case Diagrams. Each one of us presented different types of diagrams and we were able sketch our Use Case Diagrams.  
