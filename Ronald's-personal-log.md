@@ -41,3 +41,6 @@ Welcome to Ronald's personal log!
 * And as a group worked tried to work on ER diagram
 * Review the non-functional requirements
 
+# Week 8 (14.05.2020-21.05.2020)
+* Object, collaboration, sequence and DFD diagram were discussed and partially designed .
+* Use case diagrams and activity diagrams fully completed
