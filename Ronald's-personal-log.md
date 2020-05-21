@@ -36,5 +36,8 @@ Welcome to Ronald's personal log!
 *  Watched some tutorials to have a better view.
 *  Worked on uses cases.
 
-
+# Week 7 (07.05.2020-14.05.2020)
+* We didn't have a proper meeting this week but we tried all as a group work on class diagram
+* And as a group worked tried to work on ER diagram
+* Review the non-functional requirements
 
