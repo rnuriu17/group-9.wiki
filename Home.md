@@ -1,5 +1,18 @@
 # Welcome to the group-9 wiki!
 
+Week 8 (14.05.2020-21.05.2020)
+* This week we had a lot of job to do so we had three meetings with the group.
+
+## Topics discussed
+* we have to fully upgrade requirement specification document.
+* we have to separate jobs and continue designing diagrams.
+
+## Tasks assigned
+* Ermir has to work with sequence diagrams
+* mateo has to work with state diagrams
+* Invis has to work with collaboration diagram
+* Ronald has to work with ER diagram
+* Rei will deal with activity diagrams, upgrade use case diagrams and work with Dfd
 
 
 # Week 7 (07.02.2020-17.05.2020)
