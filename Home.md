@@ -1,6 +1,6 @@
 # Welcome to the group-9 wiki!
 
-Week 8 (14.05.2020-21.05.2020)
+# Week 8 (14.05.2020-21.05.2020)
 * This week we had a lot of job to do so we had three meetings with the group.
 
 ## Topics discussed
