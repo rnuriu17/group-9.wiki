@@ -34,3 +34,16 @@ Welcome to Rei's personal log!
 * We all worked as a group on use cases
 * I made the use case diagrams with draw.io together with the help of my collegues.
 * Upload the requirement specification draft.
+
+# Week 7 (07.05.2020-14.05.2020)
+* We had problems fro meeting and discussing as a group this week.
+* Everyone worked individually a little on some diagram samples.
+* Upgraded requirements, user scenarios and use cases
+
+# Week 8 (14.05.2020-21.05.2020)
+* This week we had a lot of job since last week we didn't have a proper meeting
+* Had 3 meetings with the group this week
+* I overlooked the requirement specification document and now we have the final draft ready.
+* Separated the types of diagrams two group members.
+* Everybody delivered samples to me and I had to do corrections to each of them.
+* We have final versions of activity diagrams and use case diagrams uploaded to github.
