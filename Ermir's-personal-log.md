@@ -27,6 +27,10 @@ On the fifth week all the group members were assigned with the task of working o
 # Week 6 (30.04.2020-07.05.2020)
 On the sixth week we worked on Use Cases. My task was to also look up for some possible use case diagrams.
  
+# Week 7
+We had problems on meeting this week.
+we worked on fixing some problems with requirements, user scenarios and use cases.
+
 # Week 8 (14.05.2020-21.05.2020)
 On the eighth week we worked on Diagrams.We each presented ways how to structure the diagrams and we choose the best optionS for the Diagrams.
 
