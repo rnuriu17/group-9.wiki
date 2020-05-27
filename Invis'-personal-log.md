@@ -33,3 +33,4 @@ Welcome to Invis' personal log!
 
 # Week 9 (21.05.2020-28.05.2020)
 * We constructed the State and Sequence diagrams.
+* We used Draw.io to construct the diagrams.
