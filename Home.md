@@ -1,4 +1,13 @@
 # Welcome to the group-9 wiki!
+# Week 9 (21.05.2020-28.05.2020)
+##Topics Discussed:  
+The main topics discussed this week were all Diagrams.  Searching on the internet examples and designing Diagrams. Each one of us worked on draw.io to sketch the Diagrams.   
+
+## Decisions Made:  
+We worked on all types of Diagrams.  
+ 
+## Tasks Assigned:  
+All team members updated the Diagrams assigned last week. Rei Nuriu checked and finalized State and Sequence Diagrams.   
 
 # Week 8 (14.05.2020-21.05.2020)
 * This week we had a lot of job to do so we had three meetings with the group.
@@ -15,7 +24,7 @@
 * Rei will deal with activity diagrams, upgrade use case diagrams and work with Dfd
 
 
-# Week 7 (07.02.2020-17.05.2020)
+# Week 7 (07.02.2020-14.05.2020)
 * We had a short meeting and discussed a little about what we have to improve for the job done so far and what we have to do for the following weeks.
 * Everybody should have a look on diagrams designation.
 * We have to make also researches about diagrams.
