@@ -46,5 +46,4 @@ Welcome to Ronald's personal log!
 * Use case diagrams and activity diagrams fully completed
 
 # Week 9 (21.05.2020-28.05.2020)
-* We worked on sketches,used draw.io to do the state diagrams in computer and finished all the graphics needed for the code 
-* Together with Rei Nuriu 
+* We worked on sketches,used draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Rei Nuriu 
