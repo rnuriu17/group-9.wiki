@@ -44,3 +44,7 @@ Welcome to Ronald's personal log!
 # Week 8 (14.05.2020-21.05.2020)
 * Object, collaboration, sequence and DFD diagram were discussed and partially designed .
 * Use case diagrams and activity diagrams fully completed
+
+# Week 9 (21.05.2020-28.05.2020)
+* We worked on sketches,used draw.io to do the state diagrams in computer and finished all the graphics needed for the code 
+* Together with Rei Nuriu 
