@@ -47,3 +47,8 @@ Welcome to Rei's personal log!
 * Separated the types of diagrams two group members.
 * Everybody delivered samples to me and I had to do corrections to each of them.
 * We have final versions of activity diagrams and use case diagrams uploaded to github.
+
+# Week 9 (21.05.2020-28.05.2020)
+* This week we continued upgrading the diagrams.
+* We worked on all diagrams and all team members did a good job.
+* We finalized state and sequence diagrams.
