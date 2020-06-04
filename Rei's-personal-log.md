@@ -52,3 +52,8 @@ Welcome to Rei's personal log!
 * This week we continued upgrading the diagrams.
 * We worked on all diagrams and all team members did a good job.
 * We finalized state and sequence diagrams.
+
+# Week 10 (28.05.2020-04.06.2020)
+* This week we started work with structural diagrams
+* We divided some works and I had to deal with the class diagrams
+* Did the first designs for these diagrams and will upload final ones in the next days.
