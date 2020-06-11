@@ -57,3 +57,7 @@ Welcome to Rei's personal log!
 * This week we started work with structural diagrams
 * We divided some works and I had to deal with the class diagrams
 * Did the first designs for these diagrams and will upload final ones in the next days.
+
+# Week 11 (04.06.2020-11.06.2020)
+* We continued working on the last diagrams but I am waiting for some small confirmations by the group members and by the professor to upload them.
+* Started working on the code and we have a domain working online in the internet  but still we are ate the first steps of the coding.
