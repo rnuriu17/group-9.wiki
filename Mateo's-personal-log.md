@@ -33,7 +33,7 @@ Welcome to Mateo's personal log!
 * On the eighth week our group worked on diagrams
 * Each of us gave some options and after the best one was chosen we developed them on pc.
 
-#Week 9 (21.05.2020-28.05.2020)
+# Week 9 (21.05.2020-28.05.2020)
 * On the ninth week we use draw.io to work on diagrams
 * I updated some of the last week’s diagrams.
 
