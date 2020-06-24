@@ -43,4 +43,4 @@ Welcome to Mateo's personal log!
 
 
 # Week 11 (04.06.2020-11.06.2020)
-* 
+* After working with the last diagrams that were left, we started with the coding part.
