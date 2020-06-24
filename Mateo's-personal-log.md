@@ -37,3 +37,10 @@ Welcome to Mateo's personal log!
 * On the ninth week we use draw.io to work on diagrams
 * I updated some of the last week’s diagrams.
 
+
+# Week 10 (28.05.2020-04.06.2020)
+* On the tenth week we worked on structural diagram where each one of us divided our work.
+
+
+# Week 11 (04.06.2020-11.06.2020)
+* 
