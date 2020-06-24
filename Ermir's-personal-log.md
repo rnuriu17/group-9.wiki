@@ -12,7 +12,6 @@ On the second week decided that for our project we are going to work on creating
 * and i was assigned the role of the researcher. 
 * We decided to use php for the backend and javascript, html, css & bootstrap for the frontend, and also SQLite database to process and hold data.
 
-
 # Week 3(09.04.2020-16.04.2020)
 On the third week except working on my task regarding the Requirements Specifications, my main job was to look for sketches about our Distribution System. 
 After watching the videos suggested by professor and observing different sketches of distribution systems available on the market, I presented the sketch ideas to the other members of the group.
@@ -36,3 +35,10 @@ On the eighth week we worked on Diagrams.We each presented ways how to structure
 
 # Week 9 (21.05.2020-28.05.2020)
 On the ninth week we worked on Diagrams.We used draw.io to sketch our diagrams.We worked on State and Sequence Diagrams.
+
+# Week 10 (28.05.2020-04.06.2020)
+On the tenth week we started working on structural diagrams. We designed some sketches.
+
+# Week 11 (04.06.2020-11.06.2020)
+We worked on finishing the last diagrams.
+And we also started working on the code.
